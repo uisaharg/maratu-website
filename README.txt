@@ -1,0 +1,1 @@
+Preview: extract ZIP and open index.html. Deployment: upload contents to public_html on hosting for martuarg.org.ng; enable SSL. Static HTML, not WordPress. Review captions, photo consent and partner approvals before public upload. No donation payment or WhatsApp configured. Add orphanage photos and approved leadership details later.
